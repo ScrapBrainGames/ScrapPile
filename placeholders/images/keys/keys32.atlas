@@ -1,0 +1,49 @@
+images {
+  image: "/placeholders/images/keys/arrow_key_down_32.png"
+}
+images {
+  image: "/placeholders/images/keys/arrow_key_flat_32.png"
+}
+images {
+  image: "/placeholders/images/keys/arrow_key_left_32.png"
+}
+images {
+  image: "/placeholders/images/keys/arrow_key_right_32.png"
+}
+images {
+  image: "/placeholders/images/keys/arrow_key_up_32.png"
+}
+images {
+  image: "/placeholders/images/keys/key_a_32.png"
+}
+images {
+  image: "/placeholders/images/keys/key_ctrl_32.png"
+}
+images {
+  image: "/placeholders/images/keys/key_d_32.png"
+}
+images {
+  image: "/placeholders/images/keys/key_e_32.png"
+}
+images {
+  image: "/placeholders/images/keys/key_q_32.png"
+}
+images {
+  image: "/placeholders/images/keys/key_s_32.png"
+}
+images {
+  image: "/placeholders/images/keys/key_shift_32.png"
+}
+images {
+  image: "/placeholders/images/keys/key_space_32.png"
+}
+images {
+  image: "/placeholders/images/keys/key_w_32.png"
+}
+images {
+  image: "/placeholders/images/keys/key_x_32.png"
+}
+images {
+  image: "/placeholders/images/keys/key_z_32.png"
+}
+extrude_borders: 2

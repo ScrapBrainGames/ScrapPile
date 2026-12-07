@@ -1,0 +1,31 @@
+images {
+  image: "/placeholders/images/shapes/box_round_32.png"
+}
+images {
+  image: "/placeholders/images/shapes/box_sharp_32.png"
+}
+images {
+  image: "/placeholders/images/shapes/circle_24.png"
+}
+images {
+  image: "/placeholders/images/shapes/circle_32.png"
+}
+images {
+  image: "/placeholders/images/shapes/circle_64.png"
+}
+images {
+  image: "/placeholders/images/shapes/circle_128.png"
+}
+images {
+  image: "/placeholders/images/shapes/donut_32.png"
+}
+images {
+  image: "/placeholders/images/shapes/dotted_circle_32.png"
+}
+images {
+  image: "/placeholders/images/shapes/dotted_circle_64.png"
+}
+images {
+  image: "/placeholders/images/shapes/dotted_circle_128.png"
+}
+extrude_borders: 2
