@@ -20,7 +20,9 @@ scale = 0.01
 scale_mode = stretch
 
 [project]
-title = Libraries
+title = ScrapPile
+developer = Phil Strzelecki
+publisher = Scrap Brain
 
 [library]
 include_dirs = utilities
