@@ -25,5 +25,5 @@ developer = Phil Strzelecki
 publisher = Scrap Brain
 
 [library]
-include_dirs = utilities
+include_dirs = utilities, placeholders
 
