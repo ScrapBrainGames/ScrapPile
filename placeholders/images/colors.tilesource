@@ -1,9 +1,56 @@
 image: "/placeholders/images/colors.png"
 tile_width: 32
 tile_height: 32
-collision_groups: "default"
 animations {
-  id: "anim"
+  id: "blue"
+  playback: PLAYBACK_NONE
+  frames: 12
+  frames: 11
+  frames: 10
+}
+animations {
+  id: "green"
+  playback: PLAYBACK_NONE
+  frames: 18
+  frames: 17
+  frames: 16
+}
+animations {
+  id: "grey"
+  playback: PLAYBACK_NONE
+  frames: 19
+  frames: 20
+  frames: 21
+  frames: 22
+  frames: 23
+  frames: 24
+}
+animations {
+  id: "orange"
+  playback: PLAYBACK_NONE
+  frames: 7
+  frames: 8
+  frames: 9
+}
+animations {
+  id: "purple"
+  playback: PLAYBACK_NONE
+  frames: 6
+  frames: 5
+  frames: 4
+}
+animations {
+  id: "red"
+  playback: PLAYBACK_NONE
   frames: 1
+  frames: 2
+  frames: 3
+}
+animations {
+  id: "yellow"
+  playback: PLAYBACK_NONE
+  frames: 13
+  frames: 14
+  frames: 15
 }
 extrude_borders: 2
