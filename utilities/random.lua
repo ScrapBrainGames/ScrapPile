@@ -28,4 +28,24 @@ random.coin = function(p)
 	return (math.random() < p)
 end
 
+---Random sign (1 or -1)
+---@param p number?	The probability of returning positive 1, or default to 0.5
+---@return number sign 1 or -1
+random.sign = function(p)
+	p = p or 0.5
+	return (math.random() < p) and 1 or -1
+end
+
+---Random 2D vector (vector3 with z = 0)
+---@param scale? number
+---@return vector3 v A vector3 with x and y in (-scale, scale)
+random.vector2 = function(scale)
+	scale = scale or 1
+	return vmath.vector3(
+		scale * math.random() * random.sign(),
+		scale * math.random() * random.sign(),
+		0
+	)
+end
+
 return random
