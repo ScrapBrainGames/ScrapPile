@@ -11,6 +11,8 @@ For now, just a single [random.lua](defold://open?path=/utilities/random.lua) mo
 - `choose(...)`
 - `coin(p?)`
 - `range(a, b)`
+- `sign(p?)`
+- `vector2(scale)`
 
 It also seeds the random number generator with `os.time()`.
 
