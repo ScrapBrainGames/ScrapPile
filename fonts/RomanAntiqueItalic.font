@@ -1,4 +1,4 @@
-font: "/fonts/RomanAntique.ttf"
+font: "/fonts/RomanAntiqueItalic.ttf"
 material: "/builtins/fonts/font-vector.material"
 characters: " !\"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~"
 styles {
