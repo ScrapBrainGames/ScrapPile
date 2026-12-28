@@ -1,5 +1,6 @@
 font: "/fonts/RomanAntiqueItalic.ttf"
-material: "/builtins/fonts/font-vector.material"
+material: "/builtins/fonts/font-df.material"
+size: 15
 characters: " !\"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~"
 styles {
   name: "default"
@@ -16,5 +17,4 @@ styles {
   name: "link:active"
   markup: "<color=#0c4cb2>"
 }
-vector_font_mode: VECTOR_FONT_MODE_VECTOR
-runtime: true
+vector_font_mode: VECTOR_FONT_MODE_SDF
