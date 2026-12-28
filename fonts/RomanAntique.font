@@ -18,4 +18,3 @@ styles {
   markup: "<color=#0c4cb2>"
 }
 vector_font_mode: VECTOR_FONT_MODE_SDF
-runtime: true
