@@ -1,6 +1,6 @@
 font: "/fonts/PixChicago.ttf"
 material: "/builtins/fonts/font-df.material"
-size: 15
+size: 24
 characters: " !\"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~"
 styles {
   name: "default"
